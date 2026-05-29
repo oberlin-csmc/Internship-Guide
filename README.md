@@ -14,6 +14,7 @@ Isabel's anecdote: I did essentially nothing my Sophomore summer, and physics re
 - [Intern Supply](http://www.intern.supply/) 
 - [StackOverflow Jobs](https://stackoverflow.com/jobs)
 - LinkedIn Jobs	
+- [Hanzilla Jobs](https://jobs.hanzilla.co/internships/) for Canadian internships, co-ops, new grad, junior, and entry-level roles across tech, finance, engineering, business, sciences, and more
 - [Angel List](https://angel.co/) for startups
 - [Indeed](https://www.indeed.com/)
 - [Easy-applications](https://github.com/j-delaney/easy-application)
